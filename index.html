@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodWise — Food Waste Prevention & Redistribution Platform</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">Food<span>Wise</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pantry.html">My Pantry</a></li>
+        <li><a href="donate.html">Give &amp; Get</a></li>
+        <li><a href="impact.html">Impact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <span class="mono-tag" style="color:var(--terracotta); font-weight:700;">Zero Waste • Closed Loop Systems</span>
+      <h1>Tackling Food Waste on Both Fronts</h1>
+      <p class="hero-lead">
+        Millions of tons of edible food rot in domestic kitchens, while commercial canteens discard bulk surpluses daily. FoodWise provides actionable software for households to prevent waste and institutional tools to redistribute cooked surplus in real time.
+      </p>
+      <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
+        <a href="pantry.html" class="btn">Manage Domestic Pantry</a>
+        <a href="donate.html" class="btn btn-secondary">Redistribute Surplus</a>
+      </div>
+    </section>
+
+    <div class="dual-cards-grid">
+      <div class="card">
+        <span class="mono-tag" style="color:var(--olive);">Household Prevention</span>
+        <h3 style="font-size:1.8rem; margin:0.5rem 0 1rem;">The "Smart Kitchen" Tracker</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">
+          Track grocery shelf-lives, prevent hidden refrigerator spoilage, and let our dynamic recipe engine prioritize meals based on ingredients closest to expiry.
+        </p>
+        <a href="pantry.html" class="btn">Open Pantry Dashboard →</a>
+      </div>
+
+      <div class="card">
+        <span class="mono-tag" style="color:var(--terracotta);">Commercial Redistribution</span>
+        <h3 style="font-size:1.8rem; margin:0.5rem 0 1rem;">Surplus Food Bridge</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.5rem;">
+          Connect restaurants, weddings, and institutional canteens with verified shelters and community kitchens using mathematical distance-urgency routing.
+        </p>
+        <a href="donate.html" class="btn">Post Surplus Food →</a>
+      </div>
+    </div>
+
+    <section class="how-it-works">
+      <h2>How the Ecosystem Operates</h2>
+      <div class="steps-grid">
+        <div class="step-box">
+          <span class="step-num">01</span>
+          <h4>Log or Post</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0.4rem;">
+            Households log perishable groceries; institutions broadcast prepared meal quantities with strict safety consumption windows.
+          </p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">02</span>
+          <h4>Heuristic Matching</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0.4rem;">
+            Pantry algorithms score zero-waste recipes; our donation radar calculates Haversine proximity for optimal pickup dispatch.
+          </p>
+        </div>
+        <div class="step-box">
+          <span class="step-num">03</span>
+          <h4>Avert Landfill Methane</h4>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-top:0.4rem;">
+            Food is eaten fresh. Landfill decomposition is averted, mitigating methane ($\text{CH}_4$) emissions and saving money.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    FoodWise Platform — Engineering IT Solutions for Sustainable Food Systems.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

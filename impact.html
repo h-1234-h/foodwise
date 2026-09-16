@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impact & Analytics — FoodWise</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="impact-page">
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">Food<span>Wise</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pantry.html">My Pantry</a></li>
+        <li><a href="donate.html">Give &amp; Get</a></li>
+        <li><a href="impact.html">Impact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div style="margin-bottom: 2.5rem; text-align:center;">
+      <span class="mono-tag" style="color:var(--terracotta);">Environmental Ledger</span>
+      <h2>System-Wide Impact Metrics</h2>
+      <p style="color:var(--text-muted); max-width:650px; margin:0 auto;">
+        Real-time calculation of landfill diversion, methane greenhouse gas abatement, and meal re-allocation across both domestic and commercial channels.
+      </p>
+    </div>
+
+    <!-- Counting Stat Cards -->
+    <div class="stat-cards-grid">
+      <div class="stat-card">
+        <div class="stat-number" id="counter-meals">0</div>
+        <div class="mono-tag" style="color:var(--text-muted);">Total Meals Saved</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="counter-kg">0</div>
+        <div class="mono-tag" style="color:var(--text-muted);">Kg Bio-Waste Diverted</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number" id="counter-co2">0</div>
+        <div class="mono-tag" style="color:var(--text-muted);">Kg CO2e Prevented</div>
+      </div>
+    </div>
+
+    <!-- CSS Animated Bar Chart -->
+    <section class="chart-section">
+      <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1rem;">
+        <h3>Monthly Waste Diverted (Kilograms)</h3>
+        <span class="mono-tag" style="color:var(--terracotta);">Last 6 Months</span>
+      </div>
+
+      <div class="bar-chart-container">
+        <div class="bar-wrapper">
+          <div class="bar-val">420</div>
+          <div class="bar" data-height="35"></div>
+          <div class="bar-label">Mar</div>
+        </div>
+        <div class="bar-wrapper">
+          <div class="bar-val">680</div>
+          <div class="bar" data-height="50"></div>
+          <div class="bar-label">Apr</div>
+        </div>
+        <div class="bar-wrapper">
+          <div class="bar-val">890</div>
+          <div class="bar" data-height="65"></div>
+          <div class="bar-label">May</div>
+        </div>
+        <div class="bar-wrapper">
+          <div class="bar-val">1,120</div>
+          <div class="bar" data-height="80"></div>
+          <div class="bar-label">Jun</div>
+        </div>
+        <div class="bar-wrapper">
+          <div class="bar-val">1,350</div>
+          <div class="bar" data-height="92"></div>
+          <div class="bar-label">Jul</div>
+        </div>
+        <div class="bar-wrapper">
+          <div class="bar-val">1,480</div>
+          <div class="bar" data-height="100"></div>
+          <div class="bar-label">Aug</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Practical Tips List -->
+    <section class="card" style="background:#f9f4ea;">
+      <h3 style="margin-bottom:1rem;">Evidence-Based Waste Reduction Tips</h3>
+      <div class="steps-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+        <div style="background:var(--bg-input); padding:1rem; border-radius:4px; border:1px solid var(--border-color);">
+          <strong style="color:var(--terracotta);">Ethylene Isolation</strong>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.3rem;">Keep high ethylene producers (bananas, apples) separate from leafy greens to prevent premature decay.</p>
+        </div>
+        <div style="background:var(--bg-input); padding:1rem; border-radius:4px; border:1px solid var(--border-color);">
+          <strong style="color:var(--olive);">First-In, First-Out (FIFO)</strong>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.3rem;">Place newer groceries behind older items in the fridge to ensure older stock is consumed before expiration.</p>
+        </div>
+        <div style="background:var(--bg-input); padding:1rem; border-radius:4px; border:1px solid var(--border-color);">
+          <strong style="color:var(--mustard);">Scrap Broth Stock</strong>
+          <p style="font-size:0.85rem; color:var(--text-muted); margin-top:0.3rem;">Freeze vegetable trimmings (carrot tops, celery ends, onion skins) in a container to simmer into flavorful stock.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    FoodWise Platform — Engineering IT Solutions for Sustainable Food Systems.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

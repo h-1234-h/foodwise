@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Pantry — FoodWise</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body id="pantry-page">
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand-logo">Food<span>Wise</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pantry.html">My Pantry</a></li>
+        <li><a href="donate.html">Give &amp; Get</a></li>
+        <li><a href="impact.html">Impact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div style="margin-bottom: 2rem;">
+      <h2>Smart Household Pantry</h2>
+      <p style="color:var(--text-muted);">Log grocery items to track expiry urgency and dynamically discover recipes that consume at-risk ingredients first.</p>
+    </div>
+
+    <div class="pantry-grid">
+      <!-- Left Column: Add Form & Inventory -->
+      <section>
+        <div class="card">
+          <h3 style="margin-bottom:1.25rem;">Add Fresh Grocery</h3>
+          <form id="pantry-form">
+            <div class="form-group">
+              <label for="food-name">Ingredient / Item Name</label>
+              <input type="text" id="food-name" placeholder="e.g. Tomatoes, Milk, Spinach..." required>
+            </div>
+            <div class="form-group">
+              <label for="food-days">Days Until It Spoils</label>
+              <input type="number" id="food-days" min="0" max="60" placeholder="e.g. 2" required>
+            </div>
+            <button type="submit" class="btn" style="width:100%;">Add to Inventory</button>
+          </form>
+
+          <div style="margin-top:2rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <h3>Active Items</h3>
+              <span class="mono-tag" style="color:var(--text-muted);">Urgency Sorted</span>
+            </div>
+            <ul class="item-list" id="pantry-list">
+              <!-- Dynamically populated by script.js -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Live Recipe Engine -->
+      <section>
+        <div class="card" style="background:#f9f4ea;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
+            <h3>"Cook Now" Suggestions</h3>
+            <span class="freshness-badge badge-red">Live Scored</span>
+          </div>
+          <p style="font-size:0.9rem; color:var(--text-muted); margin-bottom:1rem;">
+            Our algorithm evaluates recipe ingredients against your inventory, heavily weighting items with the shortest shelf-life.
+          </p>
+
+          <div id="recipe-matches">
+            <!-- Dynamically populated by script.js -->
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    FoodWise Platform — Engineering IT Solutions for Sustainable Food Systems.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
